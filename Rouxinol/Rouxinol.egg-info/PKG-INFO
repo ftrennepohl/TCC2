@@ -1,0 +1,38 @@
+Metadata-Version: 2.4
+Name: Rouxinol
+Version: 1.0.0
+Summary: Rouxinol 1.0.0
+Author: Anderson Faustino da Silva
+Author-email: csl@uem.br
+License: GPL-3.0
+Classifier: Development Status :: 3 - Alpha
+Classifier: Environment :: Console
+Classifier: Environment :: CPU/GPU
+Classifier: Intended Audience :: Science/Research
+Classifier: License :: OSI Approved :: GLP 3.0
+Classifier: Natural Language :: English
+Classifier: Operating System :: Unix
+Classifier: Programming Language :: Python :: 3.8
+Classifier: Programming Language :: C++
+Classifier: Topic :: Software Development :: Compilers
+License-File: LICENSE
+Requires-Dist: appdirs
+Requires-Dist: gitpython
+Requires-Dist: wget
+Requires-Dist: pygraphviz
+Requires-Dist: ir2vec==2.1.0
+Requires-Dist: wget
+Requires-Dist: xgboost
+Requires-Dist: pandas
+Requires-Dist: absl-py
+Requires-Dist: scikit-learn
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: description
+Dynamic: license
+Dynamic: license-file
+Dynamic: requires-dist
+Dynamic: summary
+
+Rouxinol: An Infrastructure to explore code representation and models.

@@ -1,0 +1,80 @@
+{
+  "functions": 197,
+  "complete": 36,
+  "incomplete": 161,
+  "blocks": 2253,
+  "phantoms": 783,
+  "edges": 3903,
+  "static": {
+    "instructions": {
+      "count": 10435,
+      "opcodes": {
+        "unknown": 10295,
+        "endbr64": 6,
+        "xor": 6,
+        "mov": 26,
+        "pop": 12,
+        "and": 3,
+        "push": 14,
+        "callq": 6,
+        "cmpb": 1,
+        "jne": 3,
+        "movb": 1,
+        "retq": 7,
+        "sub": 6,
+        "add": 10,
+        "lea": 2,
+        "sar": 4,
+        "je": 6,
+        "nopl": 2,
+        "cmp": 5,
+        "jl": 1,
+        "jmp": 3,
+        "test": 2,
+        "shr": 2,
+        "sete": 1,
+        "nopw": 1,
+        "jmpq": 6,
+        "pushq": 4
+      }
+    },
+    "calls": 302,
+    "signals": 0
+  },
+  "dynamic": {
+    "instructions": {
+      "count": 186558,
+      "opcodes": {
+        "unknown": 186088,
+        "endbr64": 6,
+        "xor": 19,
+        "mov": 83,
+        "pop": 12,
+        "and": 46,
+        "push": 14,
+        "callq": 13,
+        "cmpb": 1,
+        "jne": 39,
+        "movb": 1,
+        "retq": 7,
+        "sub": 13,
+        "add": 67,
+        "lea": 2,
+        "sar": 40,
+        "je": 20,
+        "nopl": 8,
+        "cmp": 19,
+        "jl": 1,
+        "jmp": 9,
+        "test": 9,
+        "shr": 9,
+        "sete": 8,
+        "nopw": 7,
+        "jmpq": 13,
+        "pushq": 4
+      }
+    },
+    "calls": 865,
+    "signals": 0
+  }
+}

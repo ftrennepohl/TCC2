@@ -1,0 +1,42 @@
+name: rouxinol
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.10
+  - gcc=8.5.0
+  - gxx=8.5.0
+  - gawk
+  - libstdcxx-ng
+  - graphviz
+  - py-lief
+  - capstone
+  - automake
+  - cmake
+
+  - pytorch
+  - cpuonly
+  - torchdata=0.9
+
+  - tensorflow
+  - dgl=2.3
+
+  - pip
+  - pip:
+      - absl-py
+      - appdirs
+      - gitpython
+      - networkx
+      - pandas
+      - pytest
+      - pygraphviz
+      - ir2vec==2.1.0
+      - pyaml
+      - typing-extensions
+      - scikit-learn
+      - sympy
+      - xgboost
+      - wget
+      - seaborn

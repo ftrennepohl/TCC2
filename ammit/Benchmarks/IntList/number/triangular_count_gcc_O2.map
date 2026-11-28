@@ -1,0 +1,194 @@
+0x401000:4:endbr64
+0x401004:4:sub $0x8,%rsp
+0x401008:7:mov 0x2fd1(%rip),%rax
+0x40100f:3:test %rax,%rax
+0x401012:2:je 0000000000401016 <_init+0x16>
+0x401014:2:callq *%rax
+0x401016:4:add $0x8,%rsp
+0x40101a:1:retq
+0x401020:6:pushq 0x2fca(%rip)
+0x401026:6:jmpq *0x2fcc(%rip)
+0x40102c:4:nopl 0x0(%rax)
+0x401030:6:jmpq *0x2fca(%rip)
+0x401036:5:pushq $0x0
+0x40103b:5:jmpq 0000000000401020 <_init+0x20>
+0x401040:6:jmpq *0x2fc2(%rip)
+0x401046:5:pushq $0x1
+0x40104b:5:jmpq 0000000000401020 <_init+0x20>
+0x401050:3:cmp $0x1,%edi
+0x401053:6:jle 00000000004010d7 <main+0x87>
+0x401059:3:lea -0x2(%rdi),%eax
+0x40105c:2:push %r12
+0x40105e:3:xor %r12d,%r12d
+0x401061:1:push %rbp
+0x401062:5:lea 0x10(%rsi,%rax,8),%rbp
+0x401067:1:push %rbx
+0x401068:4:lea 0x8(%rsi),%rbx
+0x40106c:4:nopl 0x0(%rax)
+0x401070:3:mov (%rbx),%rdi
+0x401073:5:callq 0000000000401040 <atoi@plt>
+0x401078:2:test %eax,%eax
+0x40107a:2:jle 00000000004010a2 <main+0x52>
+0x40107c:2:cltq
+0x40107e:8:lea 0x1(,%rax,8),%rcx
+0x401086:5:mov $0x1,%eax
+0x40108b:2:jmp 0000000000401092 <main+0x42>
+0x40108d:3:nopl (%rax)
+0x401090:2:je 00000000004010c8 <main+0x78>
+0x401092:4:add $0x1,%rax
+0x401096:3:mov %rax,%rdx
+0x401099:4:imul %rax,%rdx
+0x40109d:3:cmp %rdx,%rcx
+0x4010a0:2:jge 0000000000401090 <main+0x40>
+0x4010a2:4:add $0x8,%rbx
+0x4010a6:3:cmp %rbx,%rbp
+0x4010a9:2:jne 0000000000401070 <main+0x20>
+0x4010ab:7:lea 0xf52(%rip),%rdi
+0x4010b2:7:mov %r12d,0x2f6b(%rip)
+0x4010b9:5:callq 0000000000401030 <puts@plt>
+0x4010be:1:pop %rbx
+0x4010bf:2:xor %eax,%eax
+0x4010c1:1:pop %rbp
+0x4010c2:2:pop %r12
+0x4010c4:1:retq
+0x4010c5:3:nopl (%rax)
+0x4010c8:4:add $0x8,%rbx
+0x4010cc:4:add $0x1,%r12d
+0x4010d0:3:cmp %rbx,%rbp
+0x4010d3:2:jne 0000000000401070 <main+0x20>
+0x4010d5:2:jmp 00000000004010ab <main+0x5b>
+0x4010d7:5:mov $0x1,%eax
+0x4010dc:1:retq
+0x4010dd:3:nopl (%rax)
+0x4010e0:4:endbr64
+0x4010e4:2:xor %ebp,%ebp
+0x4010e6:3:mov %rdx,%r9
+0x4010e9:1:pop %rsi
+0x4010ea:3:mov %rsp,%rdx
+0x4010ed:4:and $0xfffffffffffffff0,%rsp
+0x4010f1:1:push %rax
+0x4010f2:1:push %rsp
+0x4010f3:7:mov $0x401280,%r8
+0x4010fa:7:mov $0x401210,%rcx
+0x401101:7:mov $0x401050,%rdi
+0x401108:6:callq *0x2eca(%rip)
+0x40110e:1:hlt
+0x40110f:1:nop
+0x401110:4:endbr64
+0x401114:1:retq
+0x401115:5:mov $0x404020,%eax
+0x40111a:6:cmp $0x404020,%rax
+0x401120:2:je 0000000000401133 <deregister_tm_clones+0x1e>
+0x401122:5:mov $0x0,%eax
+0x401127:3:test %rax,%rax
+0x40112a:2:je 0000000000401133 <deregister_tm_clones+0x1e>
+0x40112c:5:mov $0x404020,%edi
+0x401131:2:jmpq *%rax
+0x401133:1:retq
+0x401134:5:mov $0x404020,%esi
+0x401139:5:mov $0x2,%ecx
+0x40113e:7:sub $0x404020,%rsi
+0x401145:4:sar $0x3,%rsi
+0x401149:3:mov %rsi,%rax
+0x40114c:2:cqto
+0x40114e:3:idiv %rcx
+0x401151:3:mov %rax,%rsi
+0x401154:3:test %rax,%rax
+0x401157:2:je 000000000040116a <register_tm_clones+0x36>
+0x401159:5:mov $0x0,%eax
+0x40115e:3:test %rax,%rax
+0x401161:2:je 000000000040116a <register_tm_clones+0x36>
+0x401163:5:mov $0x404020,%edi
+0x401168:2:jmpq *%rax
+0x40116a:1:retq
+0x40116b:7:cmpb $0x0,0x2eae(%rip)
+0x401172:2:jne 0000000000401186 <__do_global_dtors_aux+0x1b>
+0x401174:1:push %rbp
+0x401175:3:mov %rsp,%rbp
+0x401178:5:callq 0000000000401115 <deregister_tm_clones>
+0x40117d:7:movb $0x1,0x2e9c(%rip)
+0x401184:1:pop %rbp
+0x401185:1:retq
+0x401186:1:retq
+0x401187:2:jmp 0000000000401134 <register_tm_clones>
+0x401189:7:nopl 0x0(%rax)
+0x401190:2:xor %eax,%eax
+0x401192:3:test %rdi,%rdi
+0x401195:2:js 00000000004011c5 <is_perfect_square+0x35>
+0x401197:2:je 00000000004011c0 <is_perfect_square+0x30>
+0x401199:5:mov $0x1,%eax
+0x40119e:5:mov $0x1,%edx
+0x4011a3:5:nopl 0x0(%rax,%rax,1)
+0x4011a8:3:cmp %rdx,%rdi
+0x4011ab:2:je 00000000004011c0 <is_perfect_square+0x30>
+0x4011ad:4:add $0x1,%rax
+0x4011b1:3:mov %rax,%rdx
+0x4011b4:4:imul %rax,%rdx
+0x4011b8:3:cmp %rdx,%rdi
+0x4011bb:2:jge 00000000004011a8 <is_perfect_square+0x18>
+0x4011bd:2:xor %eax,%eax
+0x4011bf:1:retq
+0x4011c0:5:mov $0x1,%eax
+0x4011c5:1:retq
+0x4011c6:10:nopw %cs:0x0(%rax,%rax,1)
+0x4011d0:2:xor %eax,%eax
+0x4011d2:2:test %edi,%edi
+0x4011d4:2:jle 000000000040120d <is_triangular+0x3d>
+0x4011d6:3:movslq %edi,%rdi
+0x4011d9:5:mov $0x1,%eax
+0x4011de:8:lea 0x1(,%rdi,8),%rcx
+0x4011e6:2:jmp 00000000004011f2 <is_triangular+0x22>
+0x4011e8:8:nopl 0x0(%rax,%rax,1)
+0x4011f0:2:je 0000000000401208 <is_triangular+0x38>
+0x4011f2:4:add $0x1,%rax
+0x4011f6:3:mov %rax,%rdx
+0x4011f9:4:imul %rax,%rdx
+0x4011fd:3:cmp %rdx,%rcx
+0x401200:2:jge 00000000004011f0 <is_triangular+0x20>
+0x401202:2:xor %eax,%eax
+0x401204:1:retq
+0x401205:3:nopl (%rax)
+0x401208:5:mov $0x1,%eax
+0x40120d:1:retq
+0x40120e:2:xchg %ax,%ax
+0x401210:4:endbr64
+0x401214:2:push %r15
+0x401216:3:mov %rdx,%r15
+0x401219:2:push %r14
+0x40121b:3:mov %rsi,%r14
+0x40121e:2:push %r13
+0x401220:3:mov %edi,%r13d
+0x401223:2:push %r12
+0x401225:7:lea 0x2bac(%rip),%r12
+0x40122c:1:push %rbp
+0x40122d:7:lea 0x2bac(%rip),%rbp
+0x401234:1:push %rbx
+0x401235:3:sub %r12,%rbp
+0x401238:4:sub $0x8,%rsp
+0x40123c:5:callq 0000000000401000 <_init>
+0x401241:4:sar $0x3,%rbp
+0x401245:2:je 0000000000401266 <__libc_csu_init+0x56>
+0x401247:2:xor %ebx,%ebx
+0x401249:7:nopl 0x0(%rax)
+0x401250:3:mov %r15,%rdx
+0x401253:3:mov %r14,%rsi
+0x401256:3:mov %r13d,%edi
+0x401259:4:callq *(%r12,%rbx,8)
+0x40125d:4:add $0x1,%rbx
+0x401261:3:cmp %rbx,%rbp
+0x401264:2:jne 0000000000401250 <__libc_csu_init+0x40>
+0x401266:4:add $0x8,%rsp
+0x40126a:1:pop %rbx
+0x40126b:1:pop %rbp
+0x40126c:2:pop %r12
+0x40126e:2:pop %r13
+0x401270:2:pop %r14
+0x401272:2:pop %r15
+0x401274:1:retq
+0x401275:11:data16 nopw %cs:0x0(%rax,%rax,1)
+0x401280:4:endbr64
+0x401284:1:retq
+0x401288:4:endbr64
+0x40128c:4:sub $0x8,%rsp
+0x401290:4:add $0x8,%rsp
+0x401294:1:retq
