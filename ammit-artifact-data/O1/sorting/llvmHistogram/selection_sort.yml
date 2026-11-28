@@ -1,0 +1,15 @@
+add: 8
+bitcast: 1
+br: 14
+call: 4
+getelementptr: 6
+icmp: 10
+load: 6
+phi: 7
+ret: 1
+select: 1
+sext: 4
+shl: 1
+store: 4
+trunc: 3
+zext: 4

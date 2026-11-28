@@ -1,0 +1,68 @@
+cfggrindDynamicHistogram:
+  O0:
+    exe: 0
+    ir: 0
+    rep: 0
+  O1:
+    exe: 0
+    ir: 0
+    rep: 0
+  O2:
+    exe: 0
+    ir: 0
+    rep: 0
+  O3:
+    exe: 0
+    ir: 0
+    rep: 0
+cfggrindHybridHistogram:
+  O0:
+    exe: 0
+    ir: 0
+    rep: 0
+  O1:
+    exe: 0
+    ir: 0
+    rep: 0
+  O2:
+    exe: 0
+    ir: 0
+    rep: 0
+  O3:
+    exe: 0
+    ir: 0
+    rep: 0
+llvmHistogram:
+  O0:
+    exe: 0
+    ir: 0
+    rep: 0
+  O1:
+    exe: 0
+    ir: 0
+    rep: 0
+  O2:
+    exe: 0
+    ir: 0
+    rep: 0
+  O3:
+    exe: 0
+    ir: 0
+    rep: 0
+x86Histogram:
+  O0:
+    exe: 0
+    ir: 0
+    rep: 0
+  O1:
+    exe: 0
+    ir: 0
+    rep: 0
+  O2:
+    exe: 0
+    ir: 0
+    rep: 0
+  O3:
+    exe: 0
+    ir: 0
+    rep: 0

@@ -1,0 +1,265 @@
+acc: 0.22727272727272727
+f1: 0.07282051282051283
+precision: 0.04666666666666667
+recall: 0.16666666666666666
+train_summary:
+- train_accuracy: 0.0
+- valid_accuracy: 0.0
+- train_accuracy: 0.0
+- valid_accuracy: 0.0
+- train_accuracy: 0.0
+- valid_accuracy: 0.0
+- train_accuracy: 0.0
+- valid_accuracy: 0.0
+- train_accuracy: 0.0
+- valid_accuracy: 0.00980392156862745
+- train_accuracy: 0.10526315789473684
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.13157894736842105
+- valid_accuracy: 0.2647058823529412
+- train_accuracy: 0.21052631578947367
+- valid_accuracy: 0.12745098039215685
+- train_accuracy: 0.15789473684210525
+- valid_accuracy: 0.12745098039215685
+- train_accuracy: 0.10526315789473684
+- valid_accuracy: 0.12745098039215685
+- train_accuracy: 0.15789473684210525
+- valid_accuracy: 0.12745098039215685
+- train_accuracy: 0.18421052631578946
+- valid_accuracy: 0.12745098039215685
+- train_accuracy: 0.15789473684210525
+- valid_accuracy: 0.12745098039215685
+- train_accuracy: 0.13157894736842105
+- valid_accuracy: 0.12745098039215685
+- train_accuracy: 0.18421052631578946
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.10526315789473684
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.18421052631578946
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.15789473684210525
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.07894736842105263
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.18421052631578946
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.13157894736842105
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.18421052631578946
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.15789473684210525
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.13157894736842105
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.07894736842105263
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.13157894736842105
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.2631578947368421
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.13157894736842105
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.07894736842105263
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.2631578947368421
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.23684210526315788
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.15789473684210525
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.21052631578947367
+- valid_accuracy: 0.1568627450980392
+- train_accuracy: 0.13157894736842105
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.10526315789473684
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.15789473684210525
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.18421052631578946
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.21052631578947367
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.13157894736842105
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.21052631578947367
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.07894736842105263
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.13157894736842105
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.2631578947368421
+- valid_accuracy: 0.1568627450980392
+- train_accuracy: 0.23684210526315788
+- valid_accuracy: 0.18627450980392157
+- train_accuracy: 0.18421052631578946
+- valid_accuracy: 0.22549019607843138
+- train_accuracy: 0.15789473684210525
+- valid_accuracy: 0.24509803921568626
+- train_accuracy: 0.15789473684210525
+- valid_accuracy: 0.23529411764705882
+- train_accuracy: 0.23684210526315788
+- valid_accuracy: 0.21568627450980393
+- train_accuracy: 0.13157894736842105
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.18421052631578946
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.15789473684210525
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.13157894736842105
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.15789473684210525
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.13157894736842105
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.10526315789473684
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.13157894736842105
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.21052631578947367
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.15789473684210525
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.18421052631578946
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.13157894736842105
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.13157894736842105
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.18421052631578946
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.15789473684210525
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.10526315789473684
+- valid_accuracy: 0.16666666666666666
+- train_accuracy: 0.2894736842105263
+- valid_accuracy: 0.21568627450980393
+- train_accuracy: 0.23684210526315788
+- valid_accuracy: 0.18627450980392157
+- train_accuracy: 0.13157894736842105
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.18421052631578946
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.15789473684210525
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.15789473684210525
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.15789473684210525
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.23684210526315788
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.15789473684210525
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.13157894736842105
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.13157894736842105
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.23684210526315788
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.10526315789473684
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.13157894736842105
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.10526315789473684
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.07894736842105263
+- valid_accuracy: 0.20588235294117646
+- train_accuracy: 0.21052631578947367
+- valid_accuracy: 0.21568627450980393
+- train_accuracy: 0.21052631578947367
+- valid_accuracy: 0.23529411764705882
+- train_accuracy: 0.21052631578947367
+- valid_accuracy: 0.1568627450980392
+- train_accuracy: 0.15789473684210525
+- valid_accuracy: 0.1568627450980392
+- train_accuracy: 0.10526315789473684
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.10526315789473684
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.10526315789473684
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.07894736842105263
+- valid_accuracy: 0.1568627450980392
+- train_accuracy: 0.13157894736842105
+- valid_accuracy: 0.1568627450980392
+- train_accuracy: 0.13157894736842105
+- valid_accuracy: 0.23529411764705882
+- train_accuracy: 0.21052631578947367
+- valid_accuracy: 0.21568627450980393
+- train_accuracy: 0.23684210526315788
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.10526315789473684
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.13157894736842105
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.15789473684210525
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.13157894736842105
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.15789473684210525
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.15789473684210525
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.23684210526315788
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.10526315789473684
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.07894736842105263
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.18421052631578946
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.13157894736842105
+- valid_accuracy: 0.14705882352941177
+- train_accuracy: 0.13157894736842105
+- valid_accuracy: 0.16666666666666666
+- train_accuracy: 0.18421052631578946
+- valid_accuracy: 0.21568627450980393
+- train_accuracy: 0.23684210526315788
+- valid_accuracy: 0.21568627450980393
+- train_accuracy: 0.3157894736842105
+- valid_accuracy: 0.21568627450980393
+y_pred:
+- 1
+- 1
+- 1
+- 1
+- 9
+- 1
+- 9
+- 9
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 9
+- 9
+- 9
+- 9
+- 9
+- 9
+- 9
+y_test:
+- 0
+- 0
+- 1
+- 1
+- 1
+- 2
+- 3
+- 4
+- 4
+- 4
+- 6
+- 6
+- 7
+- 7
+- 8
+- 8
+- 9
+- 9
+- 9
+- 10
+- 10
+- 10

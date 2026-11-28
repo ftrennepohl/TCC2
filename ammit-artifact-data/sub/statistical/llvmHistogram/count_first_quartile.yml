@@ -1,0 +1,14 @@
+add: 24
+alloca: 27
+bitcast: 2
+br: 31
+call: 9
+getelementptr: 13
+icmp: 10
+load: 82
+mul: 1
+ret: 4
+sdiv: 2
+sext: 14
+store: 42
+sub: 27

@@ -1,0 +1,15 @@
+add: 12
+alloca: 20
+br: 38
+call: 5
+getelementptr: 3
+icmp: 36
+load: 65
+mul: 16
+or: 14
+ret: 1
+sext: 3
+shl: 4
+store: 29
+sub: 26
+urem: 14

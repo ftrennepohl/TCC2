@@ -1,0 +1,12 @@
+add: 2
+and: 1
+br: 4
+call: 2
+getelementptr: 1
+icmp: 2
+load: 1
+phi: 3
+ret: 1
+store: 1
+xor: 1
+zext: 1

@@ -1,0 +1,10 @@
+add: 3
+br: 7
+call: 3
+getelementptr: 2
+icmp: 3
+load: 2
+phi: 9
+ret: 1
+sext: 2
+store: 1

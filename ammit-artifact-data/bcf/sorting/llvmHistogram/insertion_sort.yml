@@ -1,0 +1,17 @@
+add: 16
+alloca: 9
+bitcast: 2
+br: 42
+call: 4
+getelementptr: 11
+icmp: 38
+load: 79
+mul: 20
+or: 16
+phi: 1
+ret: 1
+sext: 11
+shl: 6
+store: 27
+sub: 27
+urem: 16

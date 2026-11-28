@@ -1,0 +1,11 @@
+add: 1
+alloca: 6
+br: 9
+call: 3
+getelementptr: 2
+icmp: 3
+load: 14
+ret: 1
+sext: 1
+store: 11
+sub: 2
